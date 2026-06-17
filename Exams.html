@@ -273,15 +273,15 @@
             if (nameInput === null) return;
             let brandInput = prompt("Nhập hãng sản xuất:");
             if (brandInput === null) return;
-            let priceInput = prompt("Nhập giá điện thoại (chỉ nhập số):");
+            let priceInput = prompt("Nhập giá điện thoại");
             if (priceInput === null) return;
             let convertedPrice = Number(priceInput);
             if (idInput.trim() === "" || nameInput.trim() === "" || brandInput.trim() === "") {
-                alert("Lỗi: Các trường thông tin không được để trống!");
+                alert("Lỗi: Thông tin không được để trống");
                 return;
             }
             if (isNaN(convertedPrice) || priceInput.trim() === "" || convertedPrice < 0) {
-                alert("Lỗi: Giá điện thoại phải là số dương và không được bỏ trống!");
+                alert("Lỗi: Giá điện thoại phải là số dương và không được bỏ trống");
                 return;
             }
             let newPhone = new Phone(idInput, nameInput, brandInput, convertedPrice);
